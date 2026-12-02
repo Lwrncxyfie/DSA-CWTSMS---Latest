@@ -1,0 +1,3 @@
+# Optional. qrcode = QR Code button on the Activities page; pillow = JPG/WEBP dashboard backgrounds
+qrcode[pil]
+pillow
